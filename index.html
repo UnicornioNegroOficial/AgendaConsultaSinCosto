@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Templo Espiritual Unicornio Negro</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #000000 70%, #2b2b2b);
+      color: #ffd700;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(90deg, #000, #2b2b2b);
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3);
+    }
+
+    header img {
+      width: 90px;
+      border-radius: 50%;
+      border: 2px solid #ffd700;
+      box-shadow: 0 0 20px #ffd700;
+    }
+
+    h1 {
+      color: #ffd700;
+      font-size: 1.8rem;
+      margin-top: 10px;
+    }
+
+    .form-container {
+      background: rgba(20, 20, 20, 0.9);
+      border: 1px solid #ffd700;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+      padding: 25px;
+      max-width: 400px;
+      margin: 40px auto;
+      text-align: left;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      color: #ffd700;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ffd700;
+      border-radius: 10px;
+      background-color: #111;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      box-shadow: 0 0 10px #ffd700;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #ffd700, #b8860b);
+      border: none;
+      color: #000;
+      font-weight: bold;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      box-shadow: 0 0 20px #ffd700;
+      transform: scale(1.03);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 20px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="2025081809195310.jpg" alt="Logo Unicornio Negro">
+  </header>
+
+  <h1>🌙 Bienvenido al Templo Espiritual Unicornio Negro 🌙</h1>
+
+  <div class="form-container">
+    <form id="consultaForm">
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+
+      <label for="fecha">Fecha de nacimiento</label>
+      <input type="date" id="fecha" required>
+
+      <label for="tipo">¿Qué tipo de situación espiritual deseas resolver?</label>
+      <select id="tipo" required>
+        <option value="" disabled selected>Selecciona una opción</option>
+        <option>Problemas de pareja o separación</option>
+        <option>Envidia, brujería o bloqueos energéticos</option>
+        <option>Prosperidad y dinero</option>
+        <option>Protección espiritual o limpieza</option>
+        <option>Otro tipo de caso</option>
+      </select>
+
+      <button type="submit">✨ Enviar solicitud ✨</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Templo Espiritual Unicornio Negro - Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById("consultaForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const nombre = document.getElementById("nombre").value;
+      const fecha = document.getElementById("fecha").value;
+      const tipo = document.getElementById("tipo").value;
+
+      const mensaje = `🌙 *Nueva Solicitud de Consulta* 🌙%0A%0A👤 *Nombre:* ${nombre}%0A📅 *Fecha de nacimiento:* ${fecha}%0A🔮 *Tipo de situación:* ${tipo}`;
+      
+      const numero = "15873323056";
+      const url = `https://wa.me/${numero}?text=${mensaje}`;
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>
